@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 420" font-family="system-ui,'Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13" font-weight="600">
+<style>.p{fill:#0d1526;stroke:#1e293d}.s{fill:#1e293d}.s2{fill:#2a3852}.t{fill:#fff}.m{fill:#9aa6ba}.b{fill:#0a6cff}.k{fill:#59b8ff}.l{fill:none;stroke:#59b8ff;stroke-width:1.5}.r{fill:none;stroke:#18233a;stroke-linecap:round}.n{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12px;fill:#9aa6ba}</style>
+<clipPath id="c"><rect width="560" height="420" rx="6"/></clipPath>
+<rect class="p" x=".5" y=".5" width="559" height="419" rx="6"/>
+<!-- 지도 -->
+<g clip-path="url(#c)">
+<path class="r" stroke-width="20" d="M-20 120L600 60M-20 300L600 250M120 -20L180 440M420 -20L470 440"/>
+<path class="r" stroke-width="8" d="M-20 210L600 170M280 -20L310 440M-20 390L600 350M520 -20L540 440"/>
+<circle class="s2" cx="92" cy="160" r="6"/><circle class="s2" cx="236" cy="96" r="6"/><circle class="s2" cx="470" cy="118" r="6"/><circle class="s2" cx="500" cy="300" r="6"/><circle class="s2" cx="372" cy="330" r="6"/><circle class="s2" cx="226" cy="236" r="6"/>
+<circle cx="360" cy="212" r="78" fill="#0a6cff" fill-opacity=".1"/><circle cx="360" cy="212" r="46" fill="#0a6cff" fill-opacity=".18"/>
+</g>
+<path class="b" d="M360 214c-19-25-30-38-30-53a30 30 0 0 1 60 0c0 15-11 28-30 53z"/><circle class="t" cx="360" cy="161" r="10"/>
+<!-- 검색어 -->
+<rect x="20" y="20" width="250" height="42" rx="4" fill="#050a16" stroke="#1e293d"/>
+<circle class="l" cx="41" cy="40" r="6"/><path class="l" d="M46 45l5 5"/>
+<text class="m" x="62" y="46">지역 + 업종</text>
+<!-- 플레이스 카드 -->
+<rect x="20.5" y="292.5" width="300" height="108" rx="6" fill="#050a16" stroke="#0a6cff"/>
+<rect class="b" x="34" y="306" width="80" height="80" rx="3"/>
+<text class="n" x="130" y="322">PLACE</text>
+<text class="t" x="130" y="346" font-size="16">우리 매장</text>
+<text class="m" x="130" y="372">메뉴 · 위치 · 서비스</text>
+</svg>

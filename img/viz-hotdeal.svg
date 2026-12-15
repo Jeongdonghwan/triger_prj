@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 420" font-family="system-ui,'Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13" font-weight="600">
+<style>.p{fill:#0d1526;stroke:#1e293d}.s{fill:#1e293d}.s2{fill:#2a3852}.t{fill:#fff}.m{fill:#9aa6ba}.b{fill:#0a6cff}.k{fill:#59b8ff}.n{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12px;fill:#59b8ff}</style>
+<!-- 커뮤니티 게시글 -->
+<rect class="p" x=".5" y=".5" width="329" height="419" rx="6"/>
+<text class="n" x="20" y="30">HOT DEAL</text>
+<path d="M0 44H330" stroke="#1e293d"/>
+<rect class="s2" x="20" y="60" width="240" height="12"/>
+<rect class="s" x="20" y="88" width="290" height="140" rx="3"/><path d="M20 206l70-70 60 54 50-40 110 78H20z" fill="#2a3852"/><circle class="s2" cx="262" cy="122" r="14"/>
+<rect class="s2" x="20" y="252" width="76" height="10"/><path d="M16 257H100" stroke="#9aa6ba" stroke-width="1.5"/>
+<rect class="b" x="112" y="243" width="92" height="28" rx="3"/><text class="t" x="158" y="262" text-anchor="middle">혜택 가격</text>
+<path d="M0 288H330" stroke="#1e293d"/>
+<g><circle class="s2" cx="30" cy="316" r="9"/><rect class="s" x="50" y="311" width="200" height="9"/></g>
+<g><circle class="s2" cx="30" cy="350" r="9"/><rect class="s" x="50" y="345" width="150" height="9"/></g>
+<g><circle class="s2" cx="30" cy="384" r="9"/><rect class="s" x="50" y="379" width="230" height="9"/></g>
+<!-- 게시 후 반응 -->
+<rect class="p" x="354.5" y=".5" width="205" height="419" rx="6"/>
+<text class="t" x="374" y="32">게시 후 반응</text>
+<rect class="b" x="374" y="318" width="17" height="42"/><rect class="b" x="399" y="240" width="17" height="120"/><rect class="b" x="424" y="150" width="17" height="210"/><rect class="k" x="449" y="110" width="17" height="250"/><rect class="b" x="474" y="186" width="17" height="174"/><rect class="b" x="499" y="254" width="17" height="106"/><rect class="b" x="524" y="296" width="17" height="64"/>
+<path d="M374 360.5H541" stroke="#2a3852"/>
+<text class="m" x="374" y="390">게시</text><text class="m" x="541" y="390" text-anchor="end">시간 →</text>
+</svg>

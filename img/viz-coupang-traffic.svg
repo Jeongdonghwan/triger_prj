@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 420" font-family="system-ui,'Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="13" font-weight="600">
+<style>.p{fill:#0d1526;stroke:#1e293d}.s{fill:#1e293d}.s2{fill:#2a3852}.t{fill:#fff}.m{fill:#9aa6ba}.b{fill:#0a6cff}.k{fill:#59b8ff}.l{fill:none;stroke:#59b8ff;stroke-width:1.5}.n{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12px;fill:#9aa6ba}</style>
+<!-- 검색 결과 목록 -->
+<rect class="p" x=".5" y=".5" width="339" height="419" rx="6"/>
+<rect x="16" y="16" width="308" height="40" rx="4" fill="#050a16" stroke="#1e293d"/>
+<circle class="l" cx="36" cy="35" r="6"/><path class="l" d="M41 40l5 5"/>
+<text class="m" x="56" y="41">메인 키워드</text>
+<g><text class="n" x="22" y="107">01</text><rect class="s2" x="48" y="82" width="40" height="40" rx="3"/><rect class="s" x="100" y="88" width="150" height="9"/><rect class="s" x="100" y="106" width="90" height="9"/></g>
+<g><text class="n" x="22" y="175">02</text><rect class="s2" x="48" y="150" width="40" height="40" rx="3"/><rect class="s" x="100" y="156" width="170" height="9"/><rect class="s" x="100" y="174" width="70" height="9"/></g>
+<rect x="10" y="208" width="320" height="60" rx="4" fill="#0a6cff" fill-opacity=".16" stroke="#0a6cff"/>
+<g><text class="n" x="22" y="243" fill="#59b8ff">03</text><rect class="b" x="48" y="218" width="40" height="40" rx="3"/><text class="t" x="100" y="235">내 상품</text><rect class="s2" x="100" y="245" width="120" height="8"/></g>
+<g><text class="n" x="22" y="311">04</text><rect class="s2" x="48" y="286" width="40" height="40" rx="3"/><rect class="s" x="100" y="292" width="130" height="9"/><rect class="s" x="100" y="310" width="100" height="9"/></g>
+<g><text class="n" x="22" y="379">05</text><rect class="s2" x="48" y="354" width="40" height="40" rx="3"/><rect class="s" x="100" y="360" width="160" height="9"/><rect class="s" x="100" y="378" width="80" height="9"/></g>
+<!-- 키워드 구조 -->
+<path class="l" d="M376 128C350 128 356 238 330 238M376 238H330M376 348C350 348 356 238 330 238"/>
+<g><rect class="p" x="376.5" y="100.5" width="183" height="56" rx="4"/><text class="n" x="392" y="122">KEYWORD 01</text><text class="t" x="392" y="143">메인 키워드</text></g>
+<g><rect class="p" x="376.5" y="210.5" width="183" height="56" rx="4"/><text class="n" x="392" y="232">KEYWORD 02</text><text class="t" x="392" y="253">준서브 키워드</text></g>
+<g><rect class="p" x="376.5" y="320.5" width="183" height="56" rx="4"/><text class="n" x="392" y="342">KEYWORD 03</text><text class="t" x="392" y="363">서브 키워드</text></g>
+</svg>
