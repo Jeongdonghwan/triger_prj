@@ -46,7 +46,11 @@
 
   <!-- 히어로: 짙은 바탕 + 초대형 영문 + 로고의 궤도 고리 (obl 참고) -->
   <section class="hero">
-    <canvas class="hero-orbit" aria-hidden="true"></canvas>
+    <div class="hero-orbit" aria-hidden="true">
+      <canvas></canvas>
+      <div class="mark3d"><img src="img/logo-mark.png" alt="" width="287" height="240"></div>
+      <canvas></canvas>
+    </div>
     <div class="wrap hero-body">
       <p class="label">TRIGGER MARKETING</p>
       <h1 class="hero-title">
@@ -62,11 +66,30 @@
     </div>
   </section>
 
-  <!-- 초대형 흐르는 띠 (obl 참고) -->
-  <div class="bigband" aria-hidden="true">
+  <!-- 흐르는 띠: 리뷰 진행 플랫폼. 로고는 받은 시안 그림에서 잘라 쓴 임시본 — TODO: 로고 원본 파일로 교체, 토스쇼핑 로고 추가 -->
+  <div class="bigband">
+    <p class="wrap label">REVIEW PLATFORM · 리뷰 진행 플랫폼</p>
     <div class="ticker"><div class="ticker-track">
-      <span>COUPANG</span><b></b><span class="hl">NAVER</span><b></b><span>REVIEW</span><b></b><span>VIRAL</span><b></b><span class="hl">DATA</span><b></b>
-      <span>COUPANG</span><b></b><span class="hl">NAVER</span><b></b><span>REVIEW</span><b></b><span>VIRAL</span><b></b><span class="hl">DATA</span><b></b>
+      <ul class="plat">
+        <li><span><img src="img/plat-naver.png" alt="" width="130" height="122"></span>네이버</li>
+        <li><span><img src="img/plat-coupang.png" alt="" width="158" height="122"></span>쿠팡</li>
+        <li><span><img src="img/plat-kakao.png" alt="" width="132" height="122"></span>카카오</li>
+        <li><span><img src="img/plat-gmarket.png" alt="" width="142" height="122"></span>G마켓 · 옥션</li>
+        <li><span><img src="img/plat-11st.png" alt="" width="132" height="122"></span>11번가</li>
+        <li><span><img src="img/plat-ohou.png" alt="" width="142" height="122"></span>오늘의집</li>
+        <li><span><b>toss</b> 쇼핑</span>토스쇼핑</li>
+        <li><span>기타<br>쇼핑몰</span>기타 플랫폼</li>
+      </ul>
+      <ul class="plat" aria-hidden="true">
+        <li><span><img src="img/plat-naver.png" alt="" width="130" height="122"></span>네이버</li>
+        <li><span><img src="img/plat-coupang.png" alt="" width="158" height="122"></span>쿠팡</li>
+        <li><span><img src="img/plat-kakao.png" alt="" width="132" height="122"></span>카카오</li>
+        <li><span><img src="img/plat-gmarket.png" alt="" width="142" height="122"></span>G마켓 · 옥션</li>
+        <li><span><img src="img/plat-11st.png" alt="" width="132" height="122"></span>11번가</li>
+        <li><span><img src="img/plat-ohou.png" alt="" width="142" height="122"></span>오늘의집</li>
+        <li><span><b>toss</b> 쇼핑</span>토스쇼핑</li>
+        <li><span>기타<br>쇼핑몰</span>기타 플랫폼</li>
+      </ul>
     </div></div>
   </div>
 
@@ -97,7 +120,23 @@
           <div><dt>대응 플랫폼</dt><dd>쿠팡 · 네이버 쇼핑 · 스마트스토어 · 플레이스 · 자사몰</dd></div>
           <div><dt>실행 범위</dt><dd>트래픽 · 리뷰 체험단 · 바이럴 · 데이터 리포트</dd></div>
           <div><dt>진행 방식</dt><dd>진단 → 분석 → 실행 → 리포트</dd></div>
+          <div><dt>회사 형태</dt><dd>지사 5곳을 운영하는 법인회사</dd></div>
         </dl>
+      </div>
+    </div>
+    <!-- 숫자·사진은 의뢰처 제공 (2026-12-16 수정 요청서) -->
+    <div class="wrap">
+      <dl class="stats reveal-group">
+        <div><dt>보유 리뷰어</dt><dd>11,000<small>명</small></dd></div>
+        <div><dt>진행 중인 업체</dt><dd>220<small>곳</small></dd></div>
+        <div><dt>연매출</dt><dd>200<small>억</small></dd></div>
+        <div><dt>지사</dt><dd>5<small>곳</small></dd></div>
+      </dl>
+      <div class="office reveal-group">
+        <figure><img src="img/office-1.jpg" alt="트리거 영업부 사무실" width="1400" height="1050" loading="lazy"><figcaption>01 · 영업부</figcaption></figure>
+        <figure><img src="img/office-3.jpg" alt="트리거 회의실" width="1400" height="1050" loading="lazy"><figcaption>03 · 회의실</figcaption></figure>
+        <figure><img src="img/office-4.jpg" alt="트리거 대표실" width="1400" height="1050" loading="lazy"><figcaption>04 · 대표실</figcaption></figure>
+        <figure><img src="img/office-2.jpg" alt="트리거 경영부 사무실" width="1400" height="1050" loading="lazy"><figcaption>02 · 경영부</figcaption></figure>
       </div>
     </div>
   </section>
@@ -130,53 +169,27 @@
     </div>
   </section>
 
-  <!-- 서비스: 큰 글자 카드 4장 (obl 참고) -->
+  <!-- 서비스: 한눈에 보이는 여덟 칸 (2026-12-16 수정 요청) -->
   <section class="service" id="service">
     <div class="wrap">
       <div class="sh sh-row" data-reveal>
         <div>
           <p class="label">SERVICE</p>
-          <h2 class="display">직접 실행하는<br><em>네 가지</em> 광고 서비스</h2>
+          <h2 class="display">필요한 것만<br><em>골라서</em> 맡기세요</h2>
         </div>
-        <p class="sh-note">상품과 예산에 맞게 조합합니다.</p>
+        <p class="sh-note">리뷰체험단부터 트래픽, 플레이스, 바이럴까지 직접 운영합니다. 상품을 보고 맞는 조합을 안내합니다.</p>
       </div>
-
-      <article class="svc" data-reveal>
-        <p class="svc-no">01 · COUPANG</p>
-        <div class="svc-head"><h3>COUPANG</h3><p>쿠팡 마케팅</p></div>
-        <img class="viz" src="img/viz-coupang-traffic.svg" alt="쿠팡 검색 결과와 키워드 구조 예시 화면" width="560" height="420" loading="lazy">
-        <div class="svc-body">
-          <p>상품 상태와 메인 키워드를 확인한 뒤, 노출 순위를 올리고 유지하는 데 필요한 작업을 진행합니다.</p>
-          <ul><li><a href="coupang-traffic.html">쿠팡 트래픽</a></li><li><a href="review.html">쿠팡 리뷰 · 체험단</a></li><li>순위 최적화</li></ul>
-        </div>
-      </article>
-      <article class="svc" data-reveal>
-        <p class="svc-no">02 · NAVER</p>
-        <div class="svc-head"><h3>NAVER</h3><p>네이버 마케팅</p></div>
-        <img class="viz" src="img/viz-naver-reward.svg" alt="네이버 쇼핑 검색 결과와 점검 항목 예시 화면" width="560" height="420" loading="lazy">
-        <div class="svc-body">
-          <p>쇼핑·스마트스토어·플레이스 각각의 노출 기준에 맞춰 유입과 리뷰를 관리합니다.</p>
-          <ul><li><a href="naver-reward.html">네이버 리워드 트래픽</a></li><li><a href="naver-place.html">네이버 플레이스 트래픽</a></li><li><a href="review.html">스마트스토어 리뷰 체험단</a></li><li>플레이스 리뷰 · 체험단 · 블로그 배포</li></ul>
-        </div>
-      </article>
-      <article class="svc" data-reveal>
-        <p class="svc-no">03 · VIRAL</p>
-        <div class="svc-head"><h3>VIRAL</h3><p>바이럴 마케팅</p></div>
-        <img class="viz" src="img/viz-hotdeal.svg" alt="커뮤니티 게시글과 게시 후 반응 예시 화면" width="560" height="420" loading="lazy">
-        <div class="svc-body">
-          <p>검색했을 때 브랜드를 믿고 구매할 근거가 쌓이도록 채널별 콘텐츠를 배포합니다.</p>
-          <ul><li><a href="hotdeal.html">핫딜 마케팅</a></li><li>라이브 커머스</li><li>언론 기사</li><li>유튜브</li><li>블로그 · 카페 콘텐츠</li></ul>
-        </div>
-      </article>
-      <article class="svc" data-reveal>
-        <p class="svc-no">04 · DATA</p>
-        <div class="svc-head"><h3>DATA</h3><p>브랜드 성장 솔루션</p></div>
-        <img class="viz" src="img/viz-data.svg" alt="실행 전후 추이를 담은 리포트 예시 화면" width="560" height="420" loading="lazy">
-        <div class="svc-body">
-          <p>실행 전후의 순위·유입·전환을 숫자로 남기고 다음 단계를 정합니다.</p>
-          <ul><li>키워드 분석</li><li>경쟁사 분석</li><li>데이터 리포트</li><li>운영 컨설팅</li></ul>
-        </div>
-      </article>
+      <ul class="svc-grid reveal-group">
+        <li><a href="review.html"><span>쇼핑</span><h3>리뷰체험단</h3><p>쿠팡 · 스마트스토어 체험단 운영</p></a></li>
+        <li><a href="coupang-traffic.html"><span>쇼핑</span><h3>쿠팡 트래픽</h3><p>상품 상태와 키워드에 맞춘 유입</p></a></li>
+        <li><a href="naver-reward.html"><span>쇼핑</span><h3>네이버 리워드</h3><p>스마트스토어 리워드 트래픽</p></a></li>
+        <li><div><span>플레이스</span><h3>영수증 리뷰</h3><p>네이버 플레이스 리뷰 운영</p></div></li>
+        <li><a href="naver-place.html"><span>플레이스</span><h3>플레이스 리워드</h3><p>플레이스 리워드 트래픽</p></a></li>
+        <li><a href="hotdeal.html"><span>바이럴</span><h3>핫딜</h3><p>핫딜 채널 노출</p></a></li>
+        <li><div><span>바이럴</span><h3>당근 바이럴</h3><p>당근 지역 채널 노출</p></div></li>
+        <li><div><span>바이럴</span><h3>카페 침투</h3><p>카페 채널 노출</p></div></li>
+      </ul>
+      <a class="btn btn-primary svc-cta" href="#contact" data-type="견적 문의" data-reveal>서비스 고르고 견적 요청하기</a>
     </div>
   </section>
 

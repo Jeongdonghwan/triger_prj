@@ -16,9 +16,18 @@
   addEventListener('scroll', onScroll, { passive: true });
 
   // 히어로: 로고의 기울어진 궤도 고리를 점으로 그린다
-  const cv = document.querySelector('.hero-orbit');
-  if (cv) {
-    const ctx = cv.getContext('2d');
+  const box = document.querySelector('.hero-orbit');
+  if (box) {
+    // 로고 마크 두께: 같은 그림을 뒤로 14장 겹친다
+    const mark = box.querySelector('.mark3d'), face = mark.firstElementChild;
+    for (let i = 1; i <= 14; i++) {
+      const im = face.cloneNode();
+      im.style.cssText = `transform:translateZ(${-i * 2}px);filter:brightness(.42)`;
+      mark.prepend(im);
+    }
+    // 고리의 뒤쪽 절반은 마크 뒤 캔버스에, 앞쪽 절반은 마크 앞 캔버스에 그린다
+    const [cv, cvFront] = box.querySelectorAll('canvas');
+    const ctxs = [cv.getContext('2d'), cvFront.getContext('2d')];
     const dots = Array.from({ length: 900 }, () => ({
       a: Math.random() * Math.PI * 2,          // 궤도 위 위치
       r: 1 + (Math.random() - 0.5) * 0.22,     // 고리 두께
@@ -27,14 +36,15 @@
     }));
     const tilt = -0.42;                         // 로고 고리와 같은 기울기
     let size = 0;
-    const fit = () => { size = cv.clientWidth; cv.width = cv.height = size * devicePixelRatio; };
+    const fit = () => { size = box.clientWidth; cv.width = cv.height = cvFront.width = cvFront.height = size * devicePixelRatio; };
     fit();
     addEventListener('resize', fit);
     const draw = (t) => {
       const k = devicePixelRatio, c = (size * k) / 2;
-      ctx.clearRect(0, 0, cv.width, cv.height);
+      for (const x of ctxs) x.clearRect(0, 0, cv.width, cv.height);
       for (const d of dots) {
         const a = d.a + t * 0.00006;
+        const ctx = ctxs[+(Math.sin(a) > 0)];
         const x = Math.cos(a) * d.r * size * 0.38, y = Math.sin(a) * d.r * size * 0.14;
         ctx.globalAlpha = 0.35 + 0.65 * (0.5 + 0.5 * Math.sin(a));   // 뒤쪽은 흐리게
         ctx.fillStyle = d.c;
