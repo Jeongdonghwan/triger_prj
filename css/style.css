@@ -214,12 +214,13 @@ section{padding:clamp(80px,11vw,150px) 0;position:relative}
 /* 서비스: 여덟 칸 격자 */
 .svc-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
 .svc-grid li>*{display:block;height:100%;padding:26px 24px 28px;background:var(--soft);border-radius:4px;transition:background .4s var(--ease),color .4s var(--ease)}
+.ic{display:flex;align-items:center;height:44px;margin-bottom:18px}
+.ic svg,.ic img{height:100%;width:auto}
+.ic img[src*=coupang]{height:60%}
+.svc-grid a:hover{background:#d6e5ff}
 .svc-grid span{font-family:var(--mono);font-size:12px;font-weight:700;color:var(--blue)}
 .svc-grid h3{margin:10px 0 6px;font-size:clamp(19px,1.9vw,24px);font-weight:800;letter-spacing:-.03em}
 .svc-grid p{color:var(--muted);font-size:14px}
-.svc-grid a:hover{background:var(--ink);color:#fff}
-.svc-grid a:hover span{color:var(--sky)}
-.svc-grid a:hover p{color:var(--muted-d)}
 .svc-grid a h3::after{content:'→';float:right;color:var(--blue)}
 .svc-cta{margin-top:28px}
 
