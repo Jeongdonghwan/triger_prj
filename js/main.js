@@ -55,7 +55,7 @@
     requestAnimationFrame(draw);
   }
 
-  // "무료 진단 / 견적 문의" 버튼을 누르면 폼의 문의 종류를 맞춰 둔다
+  // "쇼핑 문의 / 플레이스 문의" 버튼을 누르면 폼의 문의 종류를 맞춰 둔다
   document.addEventListener('click', (ev) => {
     const b = ev.target.closest('[data-type]');
     if (b) document.getElementById('ask-type').value = b.dataset.type;
