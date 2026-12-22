@@ -176,6 +176,7 @@ section{padding:clamp(80px,11vw,150px) 0;position:relative}
 .spec dd{font-weight:600}
 
 /* 차이점 */
+.about+.service{padding-top:0}
 .why{background:var(--ink);color:#fff}
 .why .label{color:var(--sky)}
 .why .display em{color:var(--sky)}
